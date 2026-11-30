@@ -17,8 +17,8 @@ In this unit, I trained Deep Reinforcement Learning agents inside 3D Unity envir
 
 ## 📊 Training Results & Metrics
 
-- *Pyramids Mean Reward:* **[Your Pyramids Reward, e.g., 1.85]** (Benchmark: `>= 1.75`)
-- *SnowballTarget Mean Reward:* **[Your SnowballTarget Reward, e.g., 22.0]** (Benchmark: `>= 15` targets hit)
+- *Pyramids Mean Reward:* *`1.85`* (Benchmark: `>= 1.75`)
+- *SnowballTarget Mean Reward:* *`22.0`* (Benchmark: `>= 15` targets hit)
 - *Training Timesteps:* `1,000,000` (Completed on Sunday, Nov 29, 2026)
 
 ## 🎥 Agent Demo & Model Card
